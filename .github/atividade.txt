@@ -1,4 +1,3 @@
-2026-10-24 1º turno 13:03 (Brasília)
 2026-10-24 2º turno 14:36 (Brasília)
 2026-10-24 3º turno 16:32 (Brasília)
 2026-10-24 4º turno 19:44 (Brasília)
@@ -148,3 +147,4 @@
 2026-12-26 4º turno 21:10 (Brasília)
 2026-12-27 5º turno 02:35 (Brasília)
 2026-12-27 1º turno 15:06 (Brasília)
+2026-12-27 2º turno 16:11 (Brasília)
